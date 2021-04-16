@@ -1,0 +1,18 @@
+
+## Welcome
+Wave Function Collapser is a Unity package for solving the Wave Function Collapse algorithm (WFC) with a code first solution. If you are looking for information on how the WFC algorithm works in general, check out these amazing videos by <1>, <2>, and <3>. If you'd rather do some reading, checkout this brief overview. 
+
+## Installing 
+<todo>
+
+## Quick start
+If you want to verify things are working, you should check out the example scenes included in the package. <links>
+
+## Core Code Concepts
+
+
+The entry point to the WFC in the [Generation Space](../blob/main/CodeDocs/BrewedInk-WFC-GenerationSpace.md) class. It is responsible for maintaining all of the slots and modules possibilities as the algorithm runs. When you create a [Generation Space](../blob/main/CodeDocs/BrewedInk-WFC-GenerationSpace.md), it starts out every slot with all module possibilities. There are methods on the class itself to run the WFC algorithm step by step, or to solve the entire space. 
+
+```csharp
+var space = GenerationSpace.From2DGrid(3, 3, modules, seed:24);
+```
