@@ -16,3 +16,5 @@ The entry point to the WFC in the [Generation Space](../blob/main/CodeDocs/Brewe
 ```csharp
 var space = GenerationSpace.From2DGrid(3, 3, modules, seed:24);
 ```
+
+(thing about generators and coroutines)
