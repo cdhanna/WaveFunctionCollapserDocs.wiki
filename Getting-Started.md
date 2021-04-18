@@ -1,6 +1,6 @@
 
 ## Welcome
-Wave Function Collapser is a Unity package for solving the Wave Function Collapse algorithm (WFC) with a code first solution. If you are looking for information on how the WFC algorithm works in general, check out these amazing videos by <1>, <2>, and <3>. If you'd rather do some reading, checkout this brief overview. 
+Wave Function Collapser is a Unity package for solving the Wave Function Collapse algorithm (WFC) with a code first solution. If you are looking for information on how the WFC algorithm works in general, check out these amazing videos by <1>, <2>, and <3>. If you'd rather do some reading, checkout this [overview](./Wave-Function-Collapse). 
 
 ## Installing 
 <todo>
