@@ -1,7 +1,8 @@
 The purpose of the Wave Function Collapse (WFC) algorithm is to procedurally solve problems that could have many solutions. The algorithm was popularized in this [Github Project by mxgmn](https://github.com/mxgmn/WaveFunctionCollapse). 
 
 Contents
-- [Quick Terms](#Quick_Terms)
+- [Quick Terms](#quick-terms)
+- [Overview](#overview)
 
 ***
 
