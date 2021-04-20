@@ -43,4 +43,13 @@ var space = new GenerationSpace(
 );
 ```
 
-(thing about generators and coroutines)
+#### Running the Algorithm
+Once you have a Generation Space set up, you can run the WFC algorithm on it. There are a few ways to run the algorithm but they all generally work the same way. You can either collapse a single Slot at a time, which may be helpful to author constraints onto the outcome, or you can collapse the entire space at once. The dimpliest use case is to collapse the entire space all at once.
+
+```csharp
+var collapseOperation = space.Collapse();
+foreach (var progress in collapseOperation) 
+{ 
+  // you can inspect the progress variable, or yield a render frame, or immediately proceed to the next progress operation.
+}
+```
