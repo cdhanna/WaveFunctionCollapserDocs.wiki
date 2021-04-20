@@ -22,7 +22,7 @@ var space = GenerationSpace.From2DGrid(
 );
 ```
 
-Or you can create a [Generation Space](../blob/main/CodeDocs/BrewedInk-WFC-GenerationSpace.md) by hand using the constructor.
+Or you can create a [Generation Space](../blob/main/CodeDocs/BrewedInk-WFC-GenerationSpace.md) by hand using the [constructor](BrewedInk-WFC-GenerationSpace-GenerationSpace(List-BrewedInk-WFC-Slot-_List-BrewedInk-WFC-SlotEdge-_BrewedInk-WFC-ModuleSet_System-Nullable-int-).md).
 ```csharp
 var space = new GenerationSpace(
  slots,   // all of the slots in the generation space. Similar to nodes in a directed graph.
