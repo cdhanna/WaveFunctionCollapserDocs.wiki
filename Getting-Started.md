@@ -8,11 +8,16 @@ Wave Function Collapser is a Unity package for solving the Wave Function Collaps
 ## Quick start
 If you want to verify things are working, you should check out the example scenes included in the package. <links>
 
-## Core Code Concepts
+## Unity First
+The Wave Function Collapser asset is primarily a code first solution. However, there are a few convenience utilities that can help you get set up quickly with Unity. 
+
+
+## Code First
+The hardest thing you'll have to do as you integrate the Wave Function Collasper into your project, is create your own modules and constraints. The asset is meant to solve the WFC algorithm in a general sense, which means you need to provide your own specific implementations of constraints and modules. The Wave Function Collapser comes with a few standard constraints and modules, but you should be ready to create your own.
 
 The entry point to the WFC is the [Generation Space](../blob/main/CodeDocs/BrewedInk-WFC-GenerationSpace.md) class. It is responsible for maintaining all of the [slots](./Wave-Function-Collapse#slot) and [modules](./Wave-Function-Collapse#module) possibilities as the algorithm runs. When you create a [Generation Space](../blob/main/CodeDocs/BrewedInk-WFC-GenerationSpace.md), it starts out every slot with all module possibilities. There are methods on the class itself to run the WFC algorithm step by step, or to solve the entire space. 
 
-Before you can create a [Generation Space](../blob/main/CodeDocs/BrewedInk-WFC-GenerationSpace.md), you need to have a set of [modules](./Wave-Function-Collapse#module) with [constraints](./Wave-Function-Collapse#module-constraints)
+Before you can create a [Generation Space](../blob/main/CodeDocs/BrewedInk-WFC-GenerationSpace.md), you need to have a set of [modules](./Wave-Function-Collapse#module) with [constraints](./Wave-Function-Collapse#module-constraints). You can use whatever you want for modules. You should feel free to subclass the [Module class](../blob/main/CodeDocs/BrewedInk-WFC-Module.md) and use those. The only requirement of a subclassed Module, is that you **Must implement the HashCode and Equals method**
 
 
 You can create a Generation Space with the utility method, [From2DGrid](../blob/main/CodeDocs/BrewedInk-WFC-GenerationSpace-From2DGrid(int_int_BrewedInk-WFC-ModuleSet_System-Nullable-int-_Action-List-BrewedInk-WFC-Slot-_List-BrewedInk-WFC-SlotEdge--).md)
