@@ -12,6 +12,9 @@ If you want to verify things are working, you should check out the example scene
 
 The entry point to the WFC is the [Generation Space](../blob/main/CodeDocs/BrewedInk-WFC-GenerationSpace.md) class. It is responsible for maintaining all of the [slots](./Wave-Function-Collapse#slot) and [modules](./Wave-Function-Collapse#module) possibilities as the algorithm runs. When you create a [Generation Space](../blob/main/CodeDocs/BrewedInk-WFC-GenerationSpace.md), it starts out every slot with all module possibilities. There are methods on the class itself to run the WFC algorithm step by step, or to solve the entire space. 
 
+Before you can create a [Generation Space](../blob/main/CodeDocs/BrewedInk-WFC-GenerationSpace.md), you need to have a set of [modules](./Wave-Function-Collapse#module) with [constraints](./Wave-Function-Collapse#constraints)
+
+
 You can create a Generation Space with the utility method, [From2DGrid](../blob/main/CodeDocs/BrewedInk-WFC-GenerationSpace-From2DGrid(int_int_BrewedInk-WFC-ModuleSet_System-Nullable-int-_Action-List-BrewedInk-WFC-Slot-_List-BrewedInk-WFC-SlotEdge--).md)
 ```csharp
 var space = GenerationSpace.From2DGrid(
