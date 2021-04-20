@@ -14,7 +14,12 @@ The entry point to the WFC is the [Generation Space](../blob/main/CodeDocs/Brewe
 
 You can create a Generation Space with the utility method, [From2DGrid](../blob/main/CodeDocs/BrewedInk-WFC-GenerationSpace-From2DGrid(int_int_BrewedInk-WFC-ModuleSet_System-Nullable-int-_Action-List-BrewedInk-WFC-Slot-_List-BrewedInk-WFC-SlotEdge--).md)
 ```csharp
-var space = GenerationSpace.From2DGrid(3, 3, modules, seed:24);
+var space = GenerationSpace.From2DGrid(
+ 3,       // the width of the grid
+ 3,       // the height of the grid
+ modules, // the modules that every slot will start with
+ seed:24  // an optional random seed that controls how random collapses happen
+);
 ```
 
 (thing about generators and coroutines)
