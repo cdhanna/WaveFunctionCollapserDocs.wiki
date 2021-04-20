@@ -22,4 +22,14 @@ var space = GenerationSpace.From2DGrid(
 );
 ```
 
+Or you can create a [Generation Space](../blob/main/CodeDocs/BrewedInk-WFC-GenerationSpace.md) by hand using the constructor.
+```csharp
+var space = new GenerationSpace(
+ slots,   // all of the slots in the generation space. Similar to nodes in a directed graph.
+ edges,   // all of the edges that connect slots. Similar to edges in a directed graph.
+ modules, // the modules that every slot will start with
+ seed:24  // an optional random seed that controls how random collapses happen
+);
+```
+
 (thing about generators and coroutines)
