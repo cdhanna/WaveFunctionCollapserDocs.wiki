@@ -56,7 +56,7 @@ foreach (var progress in collapseOperation)
    switch (progress) {
        case SlotModuleRemoved removed:
             break; // a module was removed from a Slot's superposition
-       case [WFCError](https://github.com/cdhanna/WaveFunctionCollapserDocs/blob/main/CodeDocs/BrewedInk-WFC-WFCError.md) error:
+       case WFCError error:
             break; // something went wrong
        default:
             break; // a non-interesting progress event. The algorithm is working hard...
