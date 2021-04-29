@@ -20,7 +20,7 @@ The entry point to the WFC is the [Generation Space](../blob/main/CodeDocs/Gener
 
 #### Custom Modules and Constraints
 
-Before you can create a [Generation Space](../blob/main/CodeDocs/BrewedInk-WFC-GenerationSpace.md), you need to have a set of [modules](./Wave-Function-Collapse#module) with [constraints](./Wave-Function-Collapse#module-constraints). You can use whatever you want for modules. You should feel free to subclass the [Module class](../blob/main/CodeDocs/BrewedInk-WFC-Module.md) and use those. The only requirement of a subclassed Module, is that you **Must implement the HashCode and Equals method**
+Before you can create a [Generation Space](../blob/main/CodeDocs/GenerationSpace.md), you need to have a set of [modules](./Wave-Function-Collapse#module) with [constraints](./Wave-Function-Collapse#module-constraints). You can use whatever you want for modules. You should feel free to subclass the [Module class](../blob/main/CodeDocs/Module.md) and use those. The only requirement of a subclassed Module, is that you **Must implement the HashCode and Equals method**
 
 #### The Generation Space
 You can create a Generation Space with the utility method, [From2DGrid](../blob/main/CodeDocs/GenerationSpace_From2DGrid(int_int_ModuleSet_Nullable_int__Action_List_Slot__List_SlotEdge__).md)
