@@ -9,11 +9,6 @@ The code is available on the Unity Asset Store. After you import the package int
 If you want to verify things are working, you should check out the example scenes included in the package. You can open the help page by going to `Help/Wave Function Collapser`. See the documentation examples here...
 * [01 - Color based Constraints](./Example-01----Color-Constraints)
 
-## Unity First
-The Wave Function Collapser asset is primarily a code first solution. However, there are a few convenience utilities that can help you get set up quickly with Unity. 
-
-#### Creating Custom WFC Configurations
-
 ## Code First
 The hardest thing you'll have to do as you integrate the Wave Function Collasper into your project, is create your own modules and constraints. The asset is meant to solve the WFC algorithm in a general sense, which means you need to provide your own specific implementations of constraints and modules. The Wave Function Collapser comes with a few standard constraints and modules, but you should be ready to create your own.
 
