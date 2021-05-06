@@ -6,7 +6,8 @@ Wave Function Collapser is a Unity package for solving the Wave Function Collaps
 The code is available on the Unity Asset Store. After you import the package into your project, you should be all set. There is a folder named `com.brewedink.wfc`. Do not rename the folder.
 
 ## Quick start
-If you want to verify things are working, you should check out the example scenes included in the package. You can open the help page by going to `Help/Wave Function Collapser`. 
+If you want to verify things are working, you should check out the example scenes included in the package. You can open the help page by going to `Help/Wave Function Collapser`. See the documentation examples here...
+* [01 - Color based Constraints](./Example-01----Color-Constraints)
 
 ## Unity First
 The Wave Function Collapser asset is primarily a code first solution. However, there are a few convenience utilities that can help you get set up quickly with Unity. 
