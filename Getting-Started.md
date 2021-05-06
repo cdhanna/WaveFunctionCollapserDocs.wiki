@@ -3,10 +3,10 @@
 Wave Function Collapser is a Unity package for solving the Wave Function Collapse algorithm (WFC) with a code first solution. If you are looking for information on how the WFC algorithm works in general, check out these amazing videos by [Oskar Stalberg](https://youtu.be/0bcZb-SsnrA) and [Martin Donald](https://www.youtube.com/watch?v=2SuvO4Gi7uY). If you'd rather do some reading, checkout this [overview](./Wave-Function-Collapse). 
 
 ## Installing 
-<todo>
+The code is available on the Unity Asset Store. After you import the package into your project, you should be all set. There is a folder named `com.brewedink.wfc`. Do not rename the folder.
 
 ## Quick start
-If you want to verify things are working, you should check out the example scenes included in the package. <links>
+If you want to verify things are working, you should check out the example scenes included in the package. You can open the help page by going to `Help/Wave Function Collapser`. 
 
 ## Unity First
 The Wave Function Collapser asset is primarily a code first solution. However, there are a few convenience utilities that can help you get set up quickly with Unity. 
