@@ -46,7 +46,7 @@ var space = new GenerationSpace(
 #### Running the Algorithm
 Once you have a Generation Space set up, you can run the WFC algorithm on it. There are a few ways to run the algorithm but they all generally work the same way. You can either collapse a single Slot at a time, which may be helpful to author constraints onto the outcome, or you can collapse the entire space at once. The simplest use case is to collapse the entire space all at once.
 
-All of the methods that collapse the wave function return enumerable sets of [WFCProgress](../blob/main/CodeDocs/WFCProgress.md). The methods use the [C# generator pattern](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/yield). Each instance of WFCProgress will tell you about the most recent action taken in the WFC algorithm. You can inspect the instance to see if a Module was removed from a Slot's superposition, or if an error happened, or if the algorithm is just continuing to run. When you call any `Collapse` method on the Generation Space, the operation won't be completed until you completely iterate through the resulting `IEnumerable<WFCProgress>`. An easy way to do that is with a `foreach` loop. This also provides you an easy to perform the algorithm at a rate that fits your desired framerate. In the code sample below, the entire Generation Space is collapsed all at once, with no render frames or pausing. Depending on the size of the Generation Space, this could cause a visible lagtime in the game.
+All of the methods that collapse the wave function return enumerable sets of [WFCProgress](../blob/main/CodeDocs/WFCProgress.md). The methods use the [C# generator pattern](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/yield). Each instance of WFCProgress will tell you about the most recent action taken in the WFC algorithm. You can inspect the instance to see if a Module was removed from a Slot's superposition, or if an error happened, or if the algorithm is just continuing to run. When you call any `Collapse` method on the Generation Space, the operation won't be completed until you completely iterate through the resulting `IEnumerable<WFCProgress>`. An easy way to do that is with a `foreach` loop. This also provides you an easy way to perform the algorithm at a rate that fits your desired framerate. In the code sample below, the entire Generation Space is collapsed all at once, with no render frames or pausing. Depending on the size of the Generation Space, this could cause a visible lagtime in the game.
 
 ```csharp
 var collapseOperation = space.Collapse();
@@ -80,4 +80,39 @@ public class ExampleBehaviour : MonoBehaviour {
        }
    }
 }
+```
+
+However, spinning up and managing your own `Coroutine` every time time you want to invoke a collapse operation can be tedious. There is a utility method that will let you run a collapse operation in a `Coroutine`, control how much time per frame is allocated to the algorithm, attach callbacks to various events, and inspect the state of the operation asynchronously. In the example below, the [RunAsCoroutine](../blob/main/CodeDocs/WFCProgressExtensions_RunAsCoroutine(IEnumerable_WFCProgress__MonoBehaviour_float).md) method converts a set of `IEnumerable<WFCProgress>` into a [WFCProgressObserver](../blob/main/CodeDocs/WFCProgressObserver.md)
+
+```csharp
+public class Example : MonoBehaviour {
+ 
+   public GenerationSpace space;
+   private WFCProgressObserver _handle;
+
+   void Start() {
+        _handle = space.Collapse()
+            .RunAsCoroutine(this, frameBudgetTime)
+            .OnSelectedModule<SpriteConfigModule>((slot, module) =>
+            {
+                // a module of `SpriteConfigModule` has been selected
+            })
+            .OnCompleted(() =>
+            {
+                // the operation is complete.
+            });
+   }
+
+    void Update()
+    {
+        if (_handle.IsComplete)
+        {
+            // the operation is complete
+            var selections = _handle.SlotSelections.Count;
+            var operations = _handle.ProgressCount;
+        }
+    }
+}
+
+
 ```
