@@ -1,5 +1,5 @@
 # Examples
-* [Example 1 - Colors](./Example-01---Colors)
+* [Example 1 - Color Constraints](./Example-01---Colors)
 
 # Overview
 * [Getting Started](./Getting-Started)
