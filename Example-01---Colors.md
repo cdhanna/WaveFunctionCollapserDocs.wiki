@@ -24,3 +24,7 @@ The Sprite Sheet configuration has several configuration options. You can see wh
 | Sample Right Padding | int | for samples taken for the right edge, how many pixels in from the right edge should the samples be taken? |
 | Sample Top Padding | int | for samples taken for the top edge, how many pixels in from the top edge should the samples be taken? |
 | Sample Low Padding | int | for samples taken for the bottom edge, how many pixels in from the bottom edge should the samples be taken? |
+
+## Setting up the GameObject
+The main Gameobject in the scene is a `WFCBoard` object. It draws all of the module possibilities per slot. The object is also responsible for handling user interactions, and running the [collase](../blob/main/CodeDocs/GenerationSpace_Collapse().md) operations on the [Generation Space](../blob/main/CodeDocs/GenerationSpace.md)
+You can make your own `WFCBoard` and assign it whatever configuration you'd like by creating one from the Hierarchy window. Right click in the Hierarchy window and select `BrewedInk WFC/2D Grid Renderer`
