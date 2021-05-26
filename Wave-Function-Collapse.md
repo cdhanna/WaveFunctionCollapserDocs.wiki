@@ -2,7 +2,6 @@ The purpose of the Wave Function Collapse (WFC) algorithm is to procedurally sol
 
 There are already several fantastic explanations of the WFC algorithm.
 * [Robert Heaton](https://robertheaton.com/2018/12/17/wavefunction-collapse-algorithm/)
-* [Boris The Brave](https://www.boristhebrave.com/2020/04/13/wave-function-collapse-explained/)
 
 ***
 
